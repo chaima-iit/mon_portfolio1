@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactez-moi - Chaima Zidi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/contact.js?v=2"></script>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Chaima Zidi</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="education.html">Parcours</a></li>
+                <li><a href="skills.html">Compétences</a></li>
+                <li><a href="experience.html">Stages</a></li>
+                <li><a href="events.html">Événements</a></li>
+                <li><a href="projects.html">Projets</a></li>
+                <li><a href="interests.html">Intérêts</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="testimonial.html">IIT Avis</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <h2 class="section-title">Me Contacter</h2>
+
+        <div class="quiz-container" style="max-width: 600px;">
+            <form name="contactForm" onsubmit="return validateContactForm()" method="post">
+                <div class="form-group">
+                    <label for="name">Nom complet:</label>
+                    <input type="text" id="name" name="name" placeholder="Votre nom">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="text" id="email" name="email" placeholder="votre@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Sujet:</label>
+                    <select id="subject" name="subject">
+                        <option value="">-- Choisir un sujet --</option>
+                        <option value="stage">Proposition de stage</option>
+                        <option value="projet">Collaboration projet</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Votre message..."></textarea>
+                </div>
+
+                <!-- Added type="button" to prevent default submission until validation passes if using onclick, 
+                     but form onsubmit="return val()" is better for semantic HTML forms. -->
+                <button type="submit" class="btn">Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy;
+            <script>document.write(new Date().getFullYear())</script> Chaima Zidi
+        </p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
